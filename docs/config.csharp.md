@@ -4,7 +4,9 @@
 
 ### Config <a name="Config" id="@cdktn/provider-cloudinit.config.Config"></a>
 
-Represents a {@link https://registry.terraform.io/providers/hashicorp/cloudinit/2.4.1/docs/resources/config cloudinit_config}.
+- *Implements:* Constructs.IConstruct, Constructs.IDependable, Io.Cdktn.ITerraformResource, Io.Cdktn.ITerraformDependable, Io.Cdktn.ITerraformAddressable, Io.Cdktn.IInterpolatingParent
+
+Represents a {@link https://registry.terraform.io/providers/hashicorp/cloudinit/2.4.1/docs/resources/config | cloudinit_config}.
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudinit.config.Config.Initializer"></a>
 
@@ -565,7 +567,7 @@ The construct id used in the generated config for the Config to import.
 
 The id of the existing Config that should be imported.
 
-Refer to the {@link https://registry.terraform.io/providers/hashicorp/cloudinit/2.4.1/docs/resources/config#import import section} in the documentation of this resource for the id to use
+Refer to the {@link https://registry.terraform.io/providers/hashicorp/cloudinit/2.4.1/docs/resources/config#import | import section} in the documentation of this resource for the id to use
 
 ---
 
@@ -992,7 +994,7 @@ Specify whether or not to base64 encode the `rendered` output.
 
 Defaults to `true`, and cannot be disabled if gzip is `true`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/cloudinit/2.4.1/docs/resources/config#base64_encode Config#base64_encode}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/cloudinit/2.4.1/docs/resources/config#base64_encode | Config#base64_encode}
 
 ---
 
@@ -1006,7 +1008,7 @@ public string Boundary { get; set; }
 
 Specify the Writer's default boundary separator. Defaults to `MIMEBOUNDARY`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/cloudinit/2.4.1/docs/resources/config#boundary Config#boundary}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/cloudinit/2.4.1/docs/resources/config#boundary | Config#boundary}
 
 ---
 
@@ -1020,7 +1022,7 @@ public bool|IResolvable Gzip { get; set; }
 
 Specify whether or not to gzip the `rendered` output. Defaults to `true`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/cloudinit/2.4.1/docs/resources/config#gzip Config#gzip}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/cloudinit/2.4.1/docs/resources/config#gzip | Config#gzip}
 
 ---
 
@@ -1034,7 +1036,7 @@ public IResolvable|ConfigPart[] Part { get; set; }
 
 part block.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/cloudinit/2.4.1/docs/resources/config#part Config#part}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/cloudinit/2.4.1/docs/resources/config#part | Config#part}
 
 ---
 
@@ -1074,7 +1076,7 @@ public string Content { get; set; }
 
 Body content for the part.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/cloudinit/2.4.1/docs/resources/config#content Config#content}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/cloudinit/2.4.1/docs/resources/config#content | Config#content}
 
 ---
 
@@ -1088,7 +1090,7 @@ public string ContentType { get; set; }
 
 A MIME-style content type to report in the header for the part. Defaults to `text/plain`.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/cloudinit/2.4.1/docs/resources/config#content_type Config#content_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/cloudinit/2.4.1/docs/resources/config#content_type | Config#content_type}
 
 ---
 
@@ -1102,7 +1104,7 @@ public string Filename { get; set; }
 
 A filename to report in the header for the part.
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/cloudinit/2.4.1/docs/resources/config#filename Config#filename}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/cloudinit/2.4.1/docs/resources/config#filename | Config#filename}
 
 ---
 
@@ -1116,13 +1118,15 @@ public string MergeType { get; set; }
 
 A value for the `X-Merge-Type` header of the part, to control [cloud-init merging behavior](https://cloudinit.readthedocs.io/en/latest/reference/merging.html).
 
-Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/cloudinit/2.4.1/docs/resources/config#merge_type Config#merge_type}
+Docs at Terraform Registry: {@link https://registry.terraform.io/providers/hashicorp/cloudinit/2.4.1/docs/resources/config#merge_type | Config#merge_type}
 
 ---
 
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ConfigPartList <a name="ConfigPartList" id="@cdktn/provider-cloudinit.config.ConfigPartList"></a>
+
+- *Implements:* Io.Cdktn.ITerraformAddressable, Io.Cdktn.IResolvable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudinit.config.ConfigPartList.Initializer"></a>
 
@@ -1283,6 +1287,8 @@ public IResolvable|ConfigPart[] InternalValue { get; }
 
 
 ### ConfigPartOutputReference <a name="ConfigPartOutputReference" id="@cdktn/provider-cloudinit.config.ConfigPartOutputReference"></a>
+
+- *Implements:* Io.Cdktn.IInterpolatingParent, Io.Cdktn.IResolvable, Io.Cdktn.ITerraformAddressable
 
 #### Initializers <a name="Initializers" id="@cdktn/provider-cloudinit.config.ConfigPartOutputReference.Initializer"></a>
 
